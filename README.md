@@ -1,5 +1,3 @@
-# Customer-Churn-Prediction
-
 # Customer Churn Prediction & Business Intelligence System
 
 ## Project Overview
